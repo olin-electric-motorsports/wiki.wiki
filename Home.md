@@ -33,7 +33,7 @@ Home: design overview and important links
  * Programming tutorials
 * Brake Light
 * Dashboard
-* Throttle
+* [Throttle](https://github.com/olin-electric-motorsports/wiki/wiki/Throttle)
 * Marketing Contacts
 
 Link to previous years’:
