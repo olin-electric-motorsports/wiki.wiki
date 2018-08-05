@@ -10,4 +10,4 @@
 The throttle at its simplest is a measure of pedal travel sent directly to the motor controller after the appropriate safety checks have been made. The way we do all of that is laid out for us pretty clearly in the rules...
 
 ## [Rules](https://www.fsaeonline.com/content/2017-18%20FSAE%20Rules%209.2.16a.pdf)
-Rules for the throttle, or the Accelerator Pedal Position Sensor, can be found on page 99.
+Rules for the throttle, or the Accelerator Pedal Position Sensor, can be found on page 99 [here](https://www.fsaeonline.com/content/2017-18%20FSAE%20Rules%209.2.16a.pdf).
