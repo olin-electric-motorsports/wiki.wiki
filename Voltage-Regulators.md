@@ -33,4 +33,5 @@ According to the 2016 rule set, an FCA was not a rules-required device. We didn'
 
 ## References
 [Datasheet](http://www.ti.com/lit/ds/symlink/tps561201.pdf)
+
 [Layout Application Note](http://www.ti.com/lit/an/slva922/slva922.pdf)
