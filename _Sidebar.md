@@ -1,3 +1,5 @@
+[[Page Template]]
+***
 * [[Home]]
   * [[Throttle]]
   * [[Accumulator]]
@@ -19,6 +21,4 @@
     * [[CAN System]]
   * [[Dashboard]]
 ***
-[[Page Template]]
-
 [[\*TEMPORARY\* - Pages to Write | Pages to Write]]
