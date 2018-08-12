@@ -16,6 +16,7 @@
   * [[Energy Meter]]
   * [[LV Electronics]]
     * [[ATmega16m1]]
+    * [[Buck Converter]]
     * [[Programming Tutorials]]
     * [[CAN System]]
   * [[Dashboard]]
