@@ -1,5 +1,4 @@
-[[Page Template]]
-
+**Navigation:**
 * [[Home]]
   * [[Throttle]]
   * [[Accumulator]]
@@ -20,5 +19,7 @@
     * [[Programming Tutorials]]
     * [[CAN System]]
   * [[Dashboard]]
+
+[[Page Template]]
 
 [[\*TEMPORARY\* - Pages to Write | Pages to Write]]
