@@ -19,6 +19,7 @@
     * [[Programming Tutorials]]
     * [[CAN System]]
   * [[Dashboard]]
+  * [[FSAE Rules]]
 
 [[Page Template]]
 
