@@ -34,4 +34,4 @@ In the 2017-2018 rule set, the FCA was added as a required system. It caused a l
 According to the 2016 rule set, an FCA was not a rules-required device. We didn't see any successful implementations of it at Formula Hybrid that year, and only 1 team attempted one at Lincoln. 
 
 ## References
-*Put links to reference material here if not in the body of your sections
+* Put links to reference material here or inline in your text, whichever is easier.
