@@ -1,4 +1,3 @@
-Site Outline:# 
 Home: design overview and important links
 + Accumulator: Capacity and Power requirements
   - Cells
