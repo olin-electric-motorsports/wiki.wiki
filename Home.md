@@ -5,7 +5,11 @@ Welcome to the Olin Electric Motorsports wiki!
 ***
 This wiki is intended to be a low activation energy knowledgebase to hold onto what we've learned over the years. If you come up with something that you don't want to be the only one responsible for knowing, this is the place to put it! This repository will help us avoid orphaning knowledge from graduating seniors and give new members a better way to learn about what we do on their own
 
-There are no real constraints on how to document what you know, but you can check out the [[Page Template]] for an example of what a page might look like. 
+There are no real constraints on how to document what you know, because the most important thing is just to get it down into a shared space. However, you can check out the [[Page Template]] for an example of what a page might look like. 
+
+To make links within the wiki, use `[[Page Name]]` for WikiLinks syntax instead of standard markdown `[link text](https://link.address.com/)`, so that broken links highlight in red:
+[[Home]] versus [[Broken Link]]
+
 
 ## About Us
 ***
