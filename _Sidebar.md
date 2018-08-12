@@ -18,5 +18,7 @@
     * [[Programming Tutorials]]
     * [[CAN System]]
   * [[Dashboard]]
-* [[Pages to Write]]
-* [[Page Template]]
+***
+[[Page Template]]
+
+[[\*TEMPORARY\* - Pages to Write | Pages to Write]]
