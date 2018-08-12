@@ -1,7 +1,7 @@
 # TEMPLATE: Flux Capacitor Array
 ***
 **NOTE:** The sections documented on this page are meant only as a guide
-
+***
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/71OpFg7VlBL._SY679_.jpg" width="200px" />
 
