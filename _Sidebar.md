@@ -13,7 +13,7 @@
   * [[Shutdown Systems]]
   * [[AIRs]]
   * [[Precharge/Discharge]]
-  * [[TSAL]]
+  * [[TSAL and AIL]]
   * [[Energy Meter]]
   * [[LV Electronics]]
     * [[ATmega16m1]]
