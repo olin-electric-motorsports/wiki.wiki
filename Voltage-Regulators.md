@@ -20,16 +20,13 @@ When using a buck converter, it's critical to review the manufacturer's datashee
 ## 2019 Design
 In 2019, we are exploring improving our output voltage ripple. You'll often hear this referred to as Vpp ([voltage-peak-to-peak](https://whatis.techtarget.com/definition/peak-to-peak-pk-pk)). It tends to be evaluated as a percentage of your output voltage. In 2018, we saw a Vpp of almost 400mV, nearly 10% of our output voltage which was nominally 5V. According to the manufacturer, we should see something closer to 25mV Vpp, about 0.5%.
 
-
+After [detailed review](https://docs.google.com/spreadsheets/d/1Thk2E3kTkgGiBrHvMAMonq55QGWWICc-4KTfHq53gRc/edit#gid=0) of the datasheet and the layout application note, the two changes we decided to make were changing our output capacitors and improving our layout. Read the layout application note linked in the references section to understand the layout considerations. The output capacitors were changed to the ones recommended by the datasheet on page 14. We will update this section as we take data on the results of these changes. -Lucky Jordan 8/12/18
 
 ## 2018 Design
-In 2018, we switched to the 1A output current version of the buck converter we used the previous year. 
+In 2018, we switched to the 1A output current version, TPS561201, of the buck converter we used the previous year. To start the year we used a [design](https://github.com/olin-electric-motorsports/MK_III-Boards/blob/master/templates/oem-kicad-template/buck.PNG) from Texas Instrument's (TI) WEBENCH application to reduce our BOM size and cost. Later in the year, we added some [parallel capacitance](https://github.com/olin-electric-motorsports/MK_III-Boards/blob/master/templates/oem-kicad-template/buck_new.PNG) on the output filter in order to reduce our output voltage ripple amplitude.
 
 ## 2017 Design
-In the 2017-2018 rule set, the FCA was added as a required system. It caused a lot of mayhem and made the FMEA dozens of lines longer. However, overall performance was improved across the board in acceleration events.
-
-## 2016 Design
-According to the 2016 rule set, an FCA was not a rules-required device. We didn't see any successful implementations of it at Formula Hybrid that year, and only 1 team attempted one at Lincoln. 
+In 2017 we used a TPS562201 buck converter with the schematic shown on page 7 of [this project](https://github.com/ljordan51/PCBs/blob/master/MSPM_Rev1_Schematic.pdf).
 
 ## References
 [Datasheet](http://www.ti.com/lit/ds/symlink/tps561201.pdf)
