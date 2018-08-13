@@ -5,8 +5,7 @@
 ** include general info about microcontrollers here **
 
 ## Design Considerations
-** stuff here about how to set up a microcontroller well **
-** this page should mostly be about hardware **
+** stuff here about how to set up a microcontroller well, this page should mostly be about hardware **
 
 ## 2018 Design
 
@@ -18,3 +17,8 @@
 
 
 ## References
+[Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8209-8-bit%20AVR%20ATmega16M1-32M1-64M1_Datasheet.pdf)
+
+[Hardware Design Considerations](http://ww1.microchip.com/downloads/en/AppNotes/AN2519-AVR-Microcontroller-Hardware-Design-Considerations-00002519B.pdf)
+
+[EMC Design Considerations](http://ww1.microchip.com/downloads/en/AppNotes/Atmel-1619-EMC-Design-Considerations_ApplicationNote_AVR040.pdf)
