@@ -22,7 +22,8 @@
     * [[CAN System]]
   * [[Dashboard]]
   * [[FSAE Rules]]
-  * [[KiCad]]
+  * [[PCB Layout]]
+    * [[KiCad]]
 
 [[Page Template]]
 
