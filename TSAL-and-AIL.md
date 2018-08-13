@@ -17,12 +17,9 @@ Rules for the AIL can be found on page 79 under EV.3.2.7.
 The FSAE rules define high voltage as any electric potential greater than or equal to 60V. Therefore, the TSAL and AIL circuits must detect the voltage present on the vehicle side of the [[AIRs]] and turn on or off when the voltage is above or below 60V respectively. In the past we have generally aimed for a threshold slightly below 60V to ensure the lights are on at 60V. Part of technical inspection includes placing a 60V potential across the [[tractive system]] to check the operation of the AIL.
 
 ## 2018 Design
- 
+
 
 ## 2017 Design
-
-
-## 2016 Design
 
 
 ## References
