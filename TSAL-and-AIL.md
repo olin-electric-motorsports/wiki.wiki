@@ -16,8 +16,11 @@ Rules for the AIL can be found on page 79 under EV.3.2.7.
 ## Design Considerations
 The FSAE rules define high voltage as any electric potential greater than or equal to 60V. Therefore, the TSAL and AIL circuits must detect the voltage present on the vehicle side of the [[AIRs]] and turn on or off when the voltage is above or below 60V respectively. In the past we have generally aimed for a threshold slightly below 60V to ensure the lights are on at 60V. Part of technical inspection includes placing a 60V potential across the [[tractive system]] to check the operation of the AIL.
 
-## 2018 Design
+## 2019 Design
 
+
+## 2018 Design
+The 2018 [design](https://raw.githubusercontent.com/olin-electric-motorsports/MK_III-Boards/master/boards/TSAL/TSAL%20v2/TSAL%20PDFs/v2.1/Schematic.PNG) consisted of a voltage divider whose node voltage was compared to a fixed voltage created by a step-down [linear regulator](https://github.com/olin-electric-motorsports/wiki/wiki/Voltage-Regulators). The output of this linear regulator was also used as the supply voltage for the AIL because it is a very low power [LED](https://en.wikipedia.org/wiki/Light-emitting_diode). Additionally, this linear regulator supplied an [opto-isolator](https://en.wikipedia.org/wiki/Opto-isolator) which controlled the low voltage power supplied to the TSAL. It is necessary to use some kind of isolation device in this stage to maintain electrical isolation between the TS and [[LV Electronics]].
 
 ## 2017 Design
 
