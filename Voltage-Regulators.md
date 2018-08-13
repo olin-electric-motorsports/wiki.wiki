@@ -4,12 +4,6 @@
 
 Many electronic devices including microcontroller units (MCUs) and many integrated circuits (ICs) run on a lower maximum voltage than is practical to supply. Some typical power supply rails for these devices include 5V, 3.3V and 1.8V. You'll often see the latter two referred to as 3V3 and 1V8 to avoid using the decimal point. In our case and in industry, it's very common to see power supplies and/or batteries that nominally supply 12V, 24V or some other higher voltage. Therefore, it's necessary to downregulate that higher [direct current](https://en.wikipedia.org/wiki/Direct_current) (DC) voltage to a lower DC voltage through some kind of voltage regulator.
 
-## Project Links
-None.
-
-## Relevant Rules
-There are not rules that control the use of voltage regulators.
-
 ## Design Considerations
 There are two main kinds of voltage regulators you'll encounter on formula: [linear regulators](https://en.wikipedia.org/wiki/Linear_regulator) and [switching regulators](https://en.wikipedia.org/wiki/Switched-mode_power_supply). You'll often hear our linear regulators referred to as [LDOs](https://en.wikipedia.org/wiki/Low-dropout_regulator) which are in a subcategory of linear regulators. In our case, we use a type of switching regulator called a [buck converter](https://en.wikipedia.org/wiki/Buck_converter). The trade-offs between switching and linear regulators are power and noise. Switching regulators tend to be more noisy as they turn the power supply on and off and use an LC (inductor-capacitor) filter to smooth it out. Linear regulators tend to use more power as they constantly keep the power supply connected and waste the extra power as heat.
 
