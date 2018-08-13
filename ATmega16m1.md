@@ -7,14 +7,8 @@
 ## Design Considerations
 ** stuff here about how to set up a microcontroller well, this page should mostly be about hardware **
 
-## 2018 Design
-
-
-## 2017 Design
-
-
-## 2016 Design
-
+## Reference Design
+** link to a reference schematic and describe parts and why they are that way and layout considerations
 
 ## References
 [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8209-8-bit%20AVR%20ATmega16M1-32M1-64M1_Datasheet.pdf)
