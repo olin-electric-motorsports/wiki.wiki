@@ -2,7 +2,7 @@
 
 <img src="http://www.ti.com/graphics/folders/partimages/TPS561201.jpg" width="200px" />
 
-Many electronic devices including microcontroller units (MCUs) and many integrated circuits (ICs) run on a lower maximum voltage than is practical to supply. Some typical power supply rails for these devices include 5V, 3.3V and 1.8V. You'll often see the latter two referred to as 3V3 and 1V8 to avoid using the decimal point. In our case and in industry, it's very common to see power supplies and/or batteries that nominally supply 12V, 24V or some other higher voltage. Therefore, it's necessary to downregulate that higher direct current (DC) voltage to a lower DC voltage through some kind of voltage regulator.
+Many electronic devices including microcontroller units (MCUs) and many integrated circuits (ICs) run on a lower maximum voltage than is practical to supply. Some typical power supply rails for these devices include 5V, 3.3V and 1.8V. You'll often see the latter two referred to as 3V3 and 1V8 to avoid using the decimal point. In our case and in industry, it's very common to see power supplies and/or batteries that nominally supply 12V, 24V or some other higher voltage. Therefore, it's necessary to downregulate that higher [direct current](https://en.wikipedia.org/wiki/Direct_current) (DC) voltage to a lower DC voltage through some kind of voltage regulator.
 
 ## Project Links
 None.
