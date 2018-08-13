@@ -22,6 +22,7 @@
     * [[CAN System]]
   * [[Dashboard]]
   * [[FSAE Rules]]
+  * [[KiCad]]
 
 [[Page Template]]
 
