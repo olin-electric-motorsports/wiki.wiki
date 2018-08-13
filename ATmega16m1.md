@@ -2,7 +2,7 @@
 
 <img src="https://www.microchip.com/_images/ics/medium-ATmega16M1-TQFP-32.png" width="200px" />
 
-** include general info about microcontrollers here, can put some stuff about what 8-bit means in terms of programming **
+The ATmega16m1 microcontroller is part of the [AVR](https://en.wikipedia.org/wiki/AVR_microcontrollers) family (or architecture) of microcontrollers developed by a company called Atmel starting in 1996 (coincidentally the year Lucky Jordan was born!). Everything these microcontrollers do is based on a set of 8-bit registers that can be found in the [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8209-8-bit%20AVR%20ATmega16M1-32M1-64M1_Datasheet.pdf). They have supply voltages, programming interfaces, and various clock configurations. This page will explain how we set up these microcontrollers from a hardware perspective and why we have done it this way.
 
 ## Design Considerations
 ** stuff here about how to set up a microcontroller well, this page should mostly be about hardware **
