@@ -2,7 +2,7 @@
 * [[Home]]
   * [[Throttle - started | Throttle]]
   * [[Accumulator]]
-  * [[Tractive System - started | Tractive System]]
+  * [[Tractive System]]
   * [[Motor Controller]]
   * [[Track modeling]]
   * [[Motor]]
