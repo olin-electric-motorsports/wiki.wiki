@@ -1,6 +1,6 @@
 **Navigation:**
 * [[Home]]
-  * [[Throttle]]
+  * [[Throttle - started | Throttle]]
   * [[Accumulator]]
   * [[Tractive System - started | Tractive System]]
   * [[Motor Controller]]
