@@ -34,6 +34,3 @@ The 2017 [TSAL design](https://github.com/ljordan51/PCBs/blob/master/TSAL_Rev1_S
 The 2017 [AIL design](https://github.com/ljordan51/PCBs/blob/master/AILPrecharge_Rev1_Schematic.pdf) consisted of a linear regulator and a tuned combination of a Zener diode and a voltage divider to trigger a [MOSFET](https://en.wikipedia.org/wiki/MOSFET) which turned the AIL on. The final design turned on the AIL at approximately 40V. This circuit was pretty difficult to reproduce in future iterations.
 
 The engineer on the 2017 Design was [Lucky Jordan](https://github.com/ljordan51). 
-
-## References
-None.
