@@ -2,7 +2,7 @@
 
 <img src="https://www.microchip.com/_images/ics/medium-ATmega16M1-TQFP-32.png" width="200px" />
 
-** include general info about microcontrollers here **
+** include general info about microcontrollers here, can put some stuff about what 8-bit means in terms of programming **
 
 ## Design Considerations
 ** stuff here about how to set up a microcontroller well, this page should mostly be about hardware **
