@@ -13,6 +13,7 @@
   * [[Shutdown Systems]]
   * [[AIRs]]
   * [[Precharge/Discharge]]
+  * [[IMD Latch]]
   * [[TSAL and AIL - ready for review | TSAL and AIL]]
   * [[Energy Meter]]
   * [[LV Electronics]]
